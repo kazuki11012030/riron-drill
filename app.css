@@ -326,11 +326,11 @@ button.row:active,.row.tap:active{background:var(--fill3)}
   box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--indigo) 22%,transparent)}
 .bridge h4{margin:0 0 5px;font-size:13px;font-weight:700;color:var(--indigo);display:flex;align-items:center;gap:5px;letter-spacing:.3px}
 .bridge h4 .ic{width:16px;height:16px}
-.bridge mark{background:none;color:var(--indigo);font-weight:700;font-size:1.06em}
+.bridge mark{background:none;color:var(--red-t);font-weight:700;font-size:1.06em}
 .bridge .formal{display:block;margin-top:6px;font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;font-size:.97em;line-height:1.75}
 .tchips{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
 .tchip{background:var(--card);border-radius:16px;padding:10px 14px;font-size:calc(14.500px*var(--fs));line-height:1.5;box-shadow:var(--shadow-card)}
-.tchip b{font-size:calc(16px*var(--fs))}
+.tchip b{font-size:calc(16px*var(--fs));color:var(--red-t)}
 .tchip i{font-style:normal;color:var(--label2);font-size:12px;margin-left:6px}
 .tchip em{font-style:normal;color:var(--indigo);font-size:13px;display:block}
 .ref{font-size:12px;color:var(--label3);margin:4px 4px 0;text-align:right}

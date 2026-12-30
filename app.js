@@ -456,11 +456,12 @@ function openPlayer(sess) {
     if (!r.d && r.p > 0 && r.p < items.length) { showQ(r.p); toast('とちゅうから再開します'); } else showIntro();
   } else showQ(0);
 }
+function markTerms(t) { return esc(t).replace(/『([^』]+)』/g, '<mark>『$1』</mark>'); }
 function bridgeHTML(b) {
   const m = String(b).match(/^(今わかったコレ、本番の試験では)『([^』]+)』([^。]*。)([\s\S]*)$/);
   const head = `<h4>${ic('bolt')}本番ではこう呼ぶ</h4>`;
-  if (!m) return `<div class="bridge">${head}${esc(b)}</div>`;
-  return `<div class="bridge">${head}${esc(m[1])}<mark>『${esc(m[2])}』</mark>${esc(m[3])}${m[4].trim() ? `<span class="formal sel-ok">${esc(m[4].trim())}</span>` : ''}</div>`;
+  if (!m) return `<div class="bridge">${head}${markTerms(b)}</div>`;
+  return `<div class="bridge">${head}${esc(m[1])}<mark>『${esc(m[2])}』</mark>${markTerms(m[3])}${m[4].trim() ? `<span class="formal sel-ok">${markTerms(m[4].trim())}</span>` : ''}</div>`;
 }
 function fbHTML(q, ok, extra) {
   let h = `<div class="fb"><div class="verdict ${ok ? 'ok' : 'ng'}"><span class="dot">${ic(ok ? 'check' : 'x')}</span>${ok ? pick(['正解！', 'そのとおり！', 'いいね、正解！']) : pick(['おしい！', 'ここで覚えよう', 'ざんねん…'])}</div>`;

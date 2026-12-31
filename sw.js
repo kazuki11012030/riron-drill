@@ -1,5 +1,5 @@
 /* 理論ドリル — オフライン用サービスワーカー（VERSION は build.py が書きかえる） */
-const VERSION = '2026.12.31-d16fbe';
+const VERSION = '2026.12.31-6e2018';
 const CORE = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'data/index.json', 'data/terms.json'];
 const CORE_CACHE = 'ronri-core-' + VERSION;
 const DATA_CACHE = 'ronri-data';

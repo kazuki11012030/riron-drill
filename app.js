@@ -22,6 +22,7 @@ const SUBJ = {
   zaimu: { name: '財務会計論', icon: 'zaimu', c: '--orange', g: ['#FF9F0A', '#FF6A3D'] },
   kansa: { name: '監査論', icon: 'kansa', c: '--teal', g: ['#22B8CF', '#2FBF71'] },
   kanri: { name: '管理会計論', icon: 'kanri', c: '--pink', g: ['#FF4F79', '#B455E8'] },
+  sozei: { name: '租税法', icon: 'sozei', c: '--green', g: ['#3CCB5A', '#0E9F6E'] },
 };
 const STEP = { 1: 'まずは直感で', 2: 'ルールと手順', 3: '例外・ひっかけ', 4: '本番チャレンジ' };
 const INTERVAL = [0, 1, 3, 7, 14, 30];
